@@ -60,7 +60,7 @@ export const RegisterForm: React.FC<RegisterFormProps> = ({
   };
 
   return (
-    <Card className="w-full max-w-md p-10">
+    <Card className="w-full max-w-md p-10 bg-gradient-to-bl">
       <CardHeader>
         <CardTitle>Register for Library</CardTitle>
         <CardDescription>
@@ -130,7 +130,7 @@ export const RegisterForm: React.FC<RegisterFormProps> = ({
               onClick={onSwitchToLogin}
               disabled={isLoading}
             >
-              Already have an account? Login here
+              Already have an account? <br /> Login here
             </Button>
           </div>
         </form>

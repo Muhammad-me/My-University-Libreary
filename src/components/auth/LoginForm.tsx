@@ -38,7 +38,7 @@ export const LoginForm: React.FC<LoginFormProps> = ({ onSwitchToRegister }) => {
   };
 
   return (
-    <Card className="w-full max-w-md p-10">
+    <Card className="w-full max-w-md p-5 lg:p-10 bg-gradient-to-tr">
       <CardHeader>
         <CardTitle>Login to Library</CardTitle>
         <CardDescription>
@@ -80,11 +80,12 @@ export const LoginForm: React.FC<LoginFormProps> = ({ onSwitchToRegister }) => {
           <div className="text-center">
             <Button
               type="button"
+              className="fo font-semibold"
               variant="link"
               onClick={onSwitchToRegister}
               disabled={isLoading}
             >
-              Don't have an account? Register here
+              Don't have an account? <br /> Register here
             </Button>
           </div>
         </form>
