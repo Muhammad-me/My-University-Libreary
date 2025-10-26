@@ -1,0 +1,145 @@
+import { Book } from "@/types/book";
+
+export const sampleBooks: Book[] = [
+  // Computer Science
+  {
+    id: "cs1",
+    title: "Clean Code",
+    author: "Robert C. Martin",
+    category: "Computer Science",
+    isbn: "978-0132350884",
+    publishYear: 2008,
+    description: "A handbook of agile software craftsmanship",
+    isAvailable: true,
+  },
+  {
+    id: "cs2",
+    title: "Introduction to Algorithms",
+    author: "Thomas H. Cormen",
+    category: "Computer Science",
+    isbn: "978-0262033848",
+    publishYear: 2009,
+    description: "Comprehensive introduction to algorithms",
+    isAvailable: false,
+  },
+  {
+    id: "cs3",
+    title: "Design Patterns",
+    author: "Gang of Four",
+    category: "Computer Science",
+    isbn: "978-0201633612",
+    publishYear: 1994,
+    description: "Elements of reusable object-oriented software",
+    isAvailable: true,
+  },
+
+  // Mathematics
+  {
+    id: "math1",
+    title: "Calculus: Early Transcendentals",
+    author: "James Stewart",
+    category: "Mathematics",
+    isbn: "978-1285741550",
+    publishYear: 2015,
+    description: "Comprehensive calculus textbook",
+    isAvailable: true,
+  },
+  {
+    id: "math2",
+    title: "Linear Algebra and Its Applications",
+    author: "David C. Lay",
+    category: "Mathematics",
+    isbn: "978-0321982384",
+    publishYear: 2015,
+    description: "Modern approach to linear algebra",
+    isAvailable: true,
+  },
+
+  // Physics
+  {
+    id: "phys1",
+    title: "University Physics",
+    author: "Hugh D. Young",
+    category: "Physics",
+    isbn: "978-0321973610",
+    publishYear: 2015,
+    description: "Comprehensive physics textbook",
+    isAvailable: false,
+  },
+  {
+    id: "phys2",
+    title: "Quantum Mechanics",
+    author: "David J. Griffiths",
+    category: "Physics",
+    isbn: "978-1107189638",
+    publishYear: 2016,
+    description: "Introduction to quantum mechanics",
+    isAvailable: true,
+  },
+
+  // Literature
+  {
+    id: "lit1",
+    title: "To Kill a Mockingbird",
+    author: "Harper Lee",
+    category: "Literature",
+    isbn: "978-0061120084",
+    publishYear: 1960,
+    description: "Classic American novel",
+    isAvailable: true,
+  },
+  {
+    id: "lit2",
+    title: "1984",
+    author: "George Orwell",
+    category: "Literature",
+    isbn: "978-0452284234",
+    publishYear: 1949,
+    description: "Dystopian social science fiction novel",
+    isAvailable: true,
+  },
+
+  // Engineering
+  {
+    id: "eng1",
+    title: "Fundamentals of Engineering Thermodynamics",
+    author: "Michael J. Moran",
+    category: "Engineering",
+    isbn: "978-1118412930",
+    publishYear: 2014,
+    description: "Engineering thermodynamics principles",
+    isAvailable: false,
+  },
+  {
+    id: "eng2",
+    title: "Structural Analysis",
+    author: "Russell C. Hibbeler",
+    category: "Engineering",
+    isbn: "978-0134610672",
+    publishYear: 2017,
+    description: "Structural engineering analysis",
+    isAvailable: true,
+  },
+
+  // Business
+  {
+    id: "bus1",
+    title: "Good to Great",
+    author: "Jim Collins",
+    category: "Business",
+    isbn: "978-0066620992",
+    publishYear: 2001,
+    description: "Why some companies make the leap and others don't",
+    isAvailable: true,
+  },
+  {
+    id: "bus2",
+    title: "The Lean Startup",
+    author: "Eric Ries",
+    category: "Business",
+    isbn: "978-0307887894",
+    publishYear: 2011,
+    description: "How today's entrepreneurs use continuous innovation",
+    isAvailable: true,
+  },
+];
